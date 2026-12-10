@@ -37,6 +37,3 @@ Rather than treating all timeframes equally, the scoring model evaluates:
 | **0 – 49** | **Low / No Trade** | Mixed or conflicting signals across timeframes; higher noise risk |
 
 
-
-License
-This project is licensed under the MIT License—see the LICENSE file for details.
